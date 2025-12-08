@@ -6,21 +6,58 @@
     <title>My Portfolio</title>
   </head>
   <body>
-    <head>
+    <header>
       <h1>Welcome my Portfolio</h1>
-    </head>
-    <nav>
-      <a href="#about">เกี่ยวกับฉัน</a>
-      <a href="#portfolio">ผลงาน</a>
-      <a href="#contact">ติดต่อ</a>
-    </nav>
-    <figure>
-      <img
-        src="https://reg.buu.ac.th/registrar/getstudentimage.asp?id=67160197"
-        alt="Trulli"
-        style="width: 20%"
-      />
-      <figcaption>Fig.1 - Trulli, Puglia, Italy.</figcaption>
-    </figure>
+      <nav style="text-align: center">
+        <a href="#about">เกี่ยวกับฉัน</a><br />
+        <a href="#portfolio">ผลงาน</a><br />
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </header>
+    <main>
+      <section id="about">
+        <h2 id="about">เกี่ยวกับฉัน</h2>
+        <figure style="text-align: center">
+          <img
+            src="https://reg.buu.ac.th/registrar/getstudentimage.asp?id=67160197"
+            alt="Trulli"
+            style="width: 20%"
+          />
+        </figure>
+        <p>
+          สวัสดีครับ มีความสนใจและศึกษา เรื่อง HTML , CSS และ JAVASCRIPT
+          กำลังพอร์ตโฟลิโอของผมครับเรียนรู้จากตามอาจารย์และทำแบบฝึกหัดต่างๆ
+        </p>
+      </section>
+      <hr />
+    </main>
+    <section id="portfolio">
+      <h2>ผลงานของฉัน</h2>
+      <figure style="text-align: center">
+        <img
+          src="image/Project1.png"
+          alt="Screenshot ของโปรเจกต์ Database Web"
+          style="width: 600px"
+        />
+        <figcaption>โปรเจกต์ที่ 1: สร้างหน้าWeb จากวิชา Database</figcaption>
+      </figure>
+      <figure style="text-align: center">
+        <img
+          src="image/Project2.png"
+          alt="Screenshot ของโปรเจกต์ Database Web"
+          style="width: 600px"
+        />
+        <figcaption>
+          โปรเจกต์ที่ 2: สร้างหน้าWebการกรองข้อมูลบนหน้าเว็บ
+        </figcaption>
+      </figure>
+    </section>
+    <hr />
+    <section id="contact">
+      <h2>ติดต่อฉัน</h2>
+      <p>อีเมล: 67160197@buu.ac.th</p>
+      <p>โทรศัพท์: 099-123-4567</p>
+    </section>
+    <hr />
   </body>
 </html>
